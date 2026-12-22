@@ -1,0 +1,4 @@
+Training target / rows,Training rows,MAE,RMSE,WMAE,WAPE (%),WMAE delta vs raw
+Raw target (main model),185611,1223.1,2558.3,1243.6,7.57,0.0
+Winsorized target (non-holiday outliers capped at median + 8*MAD),185611,1238.5,2678.5,1254.6,7.67,11.1
+Exclude D2 anomaly rows from training,184292,1221.1,2550.8,1240.1,7.56,-3.5

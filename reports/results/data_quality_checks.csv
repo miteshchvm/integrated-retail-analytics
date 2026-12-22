@@ -1,0 +1,16 @@
+Check,Result,Interpretation,Status
+Sales rows,"421,570",one row per store-dept-week,OK
+Feature rows,"8,190",45 stores x 182 weeks,OK
+Store rows,45,one per store,OK
+Weeks with sales,143,2010-02-05 -> 2012-10-26 (143 consecutive Fridays),OK
+Feature-only future weeks,39,"2012-11-02 -> 2013-07-26; no sales, excluded from training",Noted
+Stores,45,IDs 1-45,OK
+Departments,81,IDs 1-99 with gaps; 70 carry >= $10k/week,Noted
+Store-department series,"3,331",not a full 45 x 81 grid,Noted
+"Duplicate (Store, Dept, Date) rows",0,none,OK
+"Duplicate (Store, Date) feature rows",0,none,OK
+Negative Weekly_Sales rows,"1,285 (0.30%)",returns / reversals; retained as real values,Noted
+Zero Weekly_Sales rows,73,no sales recorded in the week,Noted
+Rows with any markdown (sales window),"2,295 of 6,435 (35.7%)",all store-weeks from 2011-11-11 onward; missing before = no markdown programme,Noted
+CPI / Unemployment missing in sales window,0,all 585 missing rows are future weeks after 2013-05-03,OK
+Holiday weeks in sales window,10,"Super Bowl, Labor Day, Thanksgiving, Christmas (2012 Christmas after data end)",Noted

@@ -1,0 +1,10 @@
+k,Algorithm,Silhouette,Davies-Bouldin
+3,K-Means,0.257,1.435
+3,Ward hierarchical,0.215,1.568
+3,Gaussian mixture (diag),0.268,1.367
+4,K-Means,0.194,1.479
+4,Ward hierarchical,0.234,1.231
+4,Gaussian mixture (diag),0.19,1.435
+5,K-Means,0.232,1.197
+5,Ward hierarchical,0.223,1.294
+5,Gaussian mixture (diag),0.226,1.189

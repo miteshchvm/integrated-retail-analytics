@@ -1,0 +1,11 @@
+Model,Feature set,Validation WMAE,Holdout MAE,Holdout RMSE,Holdout WMAE,Holdout WAPE (%),Holdout R2,Selected,Notes,Artifact size (MB),WMAE vs last value
+"Random Forest RF-2 (120 trees, depth 18, leaf 5, mtry 0.6)",F1,1541.6,1220.8,2549.3,1240.2,7.56,0.9867,,,54.1,-24.9%
+"Random Forest RF-1 (160 trees, depth 20, leaf 3, mtry 0.7)",F1,1540.7,1225.3,2551.8,1243.6,7.59,0.9867,,,124.2,-24.7%
+"Random Forest RF-3 (100 trees, depth 18, leaf 10, mtry 0.6)",F1,1544.2,1223.1,2558.3,1243.6,7.57,0.9866,yes,Selected model,30.2,-24.7%
+"HistGradientBoosting (600 trees, lr 0.05, 127 leaves)",F1,1718.0,1268.7,2679.1,1292.1,7.86,0.9853,,,3.9,-21.8%
+"HistGradientBoosting (400 trees, lr 0.06, 63 leaves)",F1,1754.7,1277.1,2680.7,1304.6,7.91,0.9853,,,1.3,-21.0%
+Ridge (alpha = 10),F1,1846.7,1372.6,2808.8,1419.4,8.5,0.9839,,,0.0,-14.1%
+Last value baseline (lag_1),none,1976.8,1574.3,3474.2,1651.6,9.75,0.9754,,Naive: repeat last observed week,,-0.0%
+Seasonal naive baseline (lag_52),none,2102.2,1770.6,3633.3,1780.6,10.97,0.9731,,Naive: repeat same week last year,,7.8%
+F0 RF-3 (calendar + store/dept only),F0,2336.8,2167.0,4103.7,2211.6,13.42,0.9656,,,53.2,33.9%
+Training mean baseline,none,,15293.7,22136.1,15362.1,94.72,-0.0003,,Naive: training average,,830.1%

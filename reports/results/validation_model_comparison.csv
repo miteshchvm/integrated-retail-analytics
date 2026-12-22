@@ -1,0 +1,8 @@
+Model,Feature set,Validation MAE,Validation RMSE,Validation WMAE,Validation WAPE (%),Artifact size (MB),Fit time (s)
+"Random Forest RF-1 (160 trees, depth 20, leaf 3, mtry 0.7)",F1,1511.5,3560.7,1540.7,9.31,124.2,13.4
+"Random Forest RF-2 (120 trees, depth 18, leaf 5, mtry 0.6)",F1,1511.7,3546.2,1541.6,9.31,54.1,8.0
+"Random Forest RF-3 (100 trees, depth 18, leaf 10, mtry 0.6)",F1,1515.6,3568.6,1544.2,9.34,30.2,5.6
+"HistGradientBoosting (600 trees, lr 0.05, 127 leaves)",F1,1641.4,3881.9,1718.0,10.11,3.9,5.8
+"HistGradientBoosting (400 trees, lr 0.06, 63 leaves)",F1,1673.4,3989.5,1754.7,10.31,1.3,2.2
+Ridge (alpha = 10),F1,1821.0,4019.3,1846.7,11.22,0.0,0.6
+F0 RF-3 (calendar + store/dept only),F0,2317.1,4470.8,2336.8,14.27,53.2,4.0

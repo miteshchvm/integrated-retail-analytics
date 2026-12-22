@@ -1,0 +1,82 @@
+Dept,Temperature correlation,Segment,Direction
+28,-0.782,Seasonal & promo mid-tier,Cold-weather demand
+27,-0.585,Seasonal & promo mid-tier,Cold-weather demand
+40,-0.516,Everyday core,Cold-weather demand
+18,-0.488,Extreme seasonal / clearance,Cold-weather demand
+55,-0.487,Holiday & gift seasonal,Cold-weather demand
+5,-0.473,Holiday & gift seasonal,Cold-weather demand
+17,-0.426,Seasonal & promo mid-tier,Cold-weather demand
+38,-0.385,Everyday core,Cold-weather demand
+26,-0.38,Seasonal & promo mid-tier,Cold-weather demand
+19,-0.379,Seasonal & promo mid-tier,Cold-weather demand
+1,-0.377,Everyday core,Cold-weather demand
+83,-0.374,Seasonal & promo mid-tier,Cold-weather demand
+52,-0.37,Seasonal & promo mid-tier,Cold-weather demand
+72,-0.366,Holiday & gift seasonal,Cold-weather demand
+98,-0.365,Seasonal & promo mid-tier,Cold-weather demand
+22,-0.359,Seasonal & promo mid-tier,Cold-weather demand
+59,-0.352,Extreme seasonal / clearance,Cold-weather demand
+92,-0.342,Everyday core,Cold-weather demand
+14,-0.342,Seasonal & promo mid-tier,Cold-weather demand
+44,-0.33,Seasonal & promo mid-tier,Cold-weather demand
+29,-0.309,Seasonal & promo mid-tier,Cold-weather demand
+90,-0.305,Everyday core,Cold-weather demand
+37,-0.302,Seasonal & promo mid-tier,Cold-weather demand
+60,-0.279,Seasonal & promo mid-tier,Cold-weather demand
+32,-0.277,Seasonal & promo mid-tier,Cold-weather demand
+71,-0.269,Seasonal & promo mid-tier,Cold-weather demand
+8,-0.259,Everyday core,Cold-weather demand
+21,-0.218,Seasonal & promo mid-tier,Cold-weather demand
+7,-0.211,Holiday & gift seasonal,Cold-weather demand
+82,-0.21,Everyday core,Cold-weather demand
+99,-0.206,,Cold-weather demand
+67,-0.203,Everyday core,Cold-weather demand
+48,-0.166,Seasonal & promo mid-tier,Cold-weather demand
+91,-0.161,Everyday core,Cold-weather demand
+6,-0.155,Holiday & gift seasonal,Cold-weather demand
+49,-0.145,Everyday core,Cold-weather demand
+77,-0.128,,Cold-weather demand
+47,-0.12,,Cold-weather demand
+79,-0.103,Everyday core,Cold-weather demand
+45,-0.101,,Cold-weather demand
+43,-0.075,,Cold-weather demand
+54,-0.067,,Cold-weather demand
+41,-0.059,Seasonal & promo mid-tier,Cold-weather demand
+85,-0.056,Seasonal & promo mid-tier,Cold-weather demand
+78,-0.052,,Cold-weather demand
+23,-0.049,Everyday core,Cold-weather demand
+33,-0.017,Seasonal & promo mid-tier,Cold-weather demand
+46,-0.014,Everyday core,Cold-weather demand
+50,0.003,,Warm-weather demand
+24,0.014,Seasonal & promo mid-tier,Warm-weather demand
+51,0.019,,Warm-weather demand
+25,0.048,Everyday core,Warm-weather demand
+39,0.053,,Warm-weather demand
+87,0.064,Seasonal & promo mid-tier,Warm-weather demand
+93,0.095,Everyday core,Warm-weather demand
+74,0.137,Seasonal & promo mid-tier,Warm-weather demand
+35,0.157,Everyday core,Warm-weather demand
+80,0.171,Everyday core,Warm-weather demand
+31,0.174,Seasonal & promo mid-tier,Warm-weather demand
+56,0.203,Everyday core,Warm-weather demand
+58,0.216,Seasonal & promo mid-tier,Warm-weather demand
+36,0.23,Seasonal & promo mid-tier,Warm-weather demand
+65,0.255,,Warm-weather demand
+2,0.266,Everyday core,Warm-weather demand
+11,0.274,Everyday core,Warm-weather demand
+34,0.276,Everyday core,Warm-weather demand
+4,0.305,Everyday core,Warm-weather demand
+81,0.386,Everyday core,Warm-weather demand
+3,0.406,Everyday core,Warm-weather demand
+30,0.408,Everyday core,Warm-weather demand
+13,0.421,Everyday core,Warm-weather demand
+97,0.444,Everyday core,Warm-weather demand
+94,0.448,Everyday core,Warm-weather demand
+10,0.455,Everyday core,Warm-weather demand
+20,0.462,Seasonal & promo mid-tier,Warm-weather demand
+96,0.541,Everyday core,Warm-weather demand
+16,0.559,Everyday core,Warm-weather demand
+42,0.617,Everyday core,Warm-weather demand
+95,0.735,Everyday core,Warm-weather demand
+9,0.784,Everyday core,Warm-weather demand
+12,0.851,Everyday core,Warm-weather demand

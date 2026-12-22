@@ -1,0 +1,6 @@
+segment,Rows,Actual sales ($M),Model bias (%),Model WAPE (%),Last-year WAPE (%)
+Everyday core,13407.0,334.4,-0.7,9.9,9.5
+Extreme seasonal / clearance,796.0,11.3,-21.2,40.0,72.6
+Holiday & gift seasonal,1903.0,81.5,-16.0,31.6,20.4
+Not segmented,489.0,0.5,8.2,17.4,42.0
+Seasonal & promo mid-tier,9451.0,70.1,-2.4,17.4,15.5

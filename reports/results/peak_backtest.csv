@@ -1,0 +1,9 @@
+Horizon (weeks),Method,Rows,MAE,WMAE,WAPE (%),Chain MAPE (%),Chain bias (%),Worst chain week (%)
+1,Last value (lag 1),26046,4962.3,7026.8,25.96,20.33,3.34,67.09
+1,Same week last year (lag 52),26046,2603.2,2691.7,13.62,4.47,-3.08,-11.62
+1,Same week last year x recent chain growth,26046,2625.0,2773.4,13.73,3.21,-0.55,-13.86
+1,"Selected model (RF-3, F1), trained to Oct 2011",26046,2902.8,3971.6,15.19,9.38,-2.25,-23.97
+1,"RF-3, F1, training rows without 52-week history added",26046,2713.8,3733.6,14.2,4.28,-1.05,-11.73
+4,Last known value (lag 4),26046,4317.1,5098.6,22.59,11.27,-9.66,-31.04
+4,Same week last year (lag 52),26046,2603.2,2691.7,13.62,4.47,-3.08,-11.62
+4,"Selected model (RF-3), trained to Oct 2011",26046,2816.2,3480.0,14.73,6.77,-5.53,-21.37

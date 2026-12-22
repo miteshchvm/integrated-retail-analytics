@@ -1,0 +1,4 @@
+k,Bootstrap ARI mean,Bootstrap ARI SD,Reps,Subsample
+3,0.555,0.245,30,80% of stores
+4,0.554,0.192,30,80% of stores
+5,0.629,0.182,30,80% of stores

@@ -1,0 +1,41 @@
+rule,antecedent,consequent,support,confidence,lift,conf_A_B,conf_B_A,validation_lift,validation_support,replicated,antecedent_segment,consequent_segment
+33 -> 24,33,24,0.204,0.809,3.2,0.805,0.809,4.493,0.137,True,Seasonal & promo mid-tier,Seasonal & promo mid-tier
+18 -> 1,18,1,0.184,0.78,2.596,0.612,0.78,2.673,0.183,True,Extreme seasonal / clearance,Everyday core
+90 -> 92,90,92,0.23,0.765,2.545,0.765,0.765,2.66,0.241,True,Everyday core,Everyday core
+35 -> 34,35,34,0.148,0.599,2.41,0.597,0.599,3.649,0.096,True,Everyday core,Everyday core
+55 -> 5,55,5,0.184,0.703,2.371,0.621,0.703,2.143,0.125,True,Holiday & gift seasonal,Holiday & gift seasonal
+18 -> 27,18,27,0.147,0.622,2.371,0.622,0.559,2.364,0.11,True,Extreme seasonal / clearance,Seasonal & promo mid-tier
+56 -> 16,56,16,0.195,0.713,2.37,0.65,0.713,2.143,0.148,True,Everyday core,Everyday core
+18 -> 26,18,26,0.147,0.624,2.325,0.624,0.548,2.137,0.106,True,Extreme seasonal / clearance,Seasonal & promo mid-tier
+18 -> 28,18,28,0.156,0.66,2.309,0.66,0.544,2.129,0.124,True,Extreme seasonal / clearance,Seasonal & promo mid-tier
+29 -> 27,29,27,0.149,0.6,2.286,0.567,0.6,2.983,0.098,True,Seasonal & promo mid-tier,Seasonal & promo mid-tier
+24 -> 31,24,31,0.163,0.645,2.275,0.645,0.575,2.485,0.11,True,Seasonal & promo mid-tier,Seasonal & promo mid-tier
+18 -> 44,18,44,0.136,0.577,2.26,0.577,0.533,2.35,0.098,True,Extreme seasonal / clearance,Seasonal & promo mid-tier
+18 -> 5,18,5,0.158,0.67,2.259,0.532,0.67,2.151,0.141,True,Extreme seasonal / clearance,Holiday & gift seasonal
+30 -> 34,30,34,0.137,0.555,2.234,0.555,0.552,3.83,0.1,True,Everyday core,Everyday core
+24 -> 26,24,26,0.151,0.597,2.227,0.597,0.563,2.65,0.102,True,Seasonal & promo mid-tier,Seasonal & promo mid-tier
+2 -> 4,2,4,0.201,0.669,2.224,0.669,0.669,2.258,0.204,True,Everyday core,Everyday core
+97 -> 95,97,95,0.196,0.667,2.218,0.651,0.667,2.274,0.206,True,Everyday core,Everyday core
+33 -> 31,33,31,0.158,0.628,2.216,0.558,0.628,2.461,0.107,True,Seasonal & promo mid-tier,Seasonal & promo mid-tier
+36 -> 23,36,23,0.148,0.598,2.215,0.548,0.598,2.73,0.097,True,Seasonal & promo mid-tier,Everyday core
+93 -> 97,93,97,0.179,0.648,2.208,0.648,0.61,2.181,0.197,True,Everyday core,Everyday core
+55 -> 72,55,72,0.162,0.618,2.192,0.618,0.574,2.118,0.105,True,Holiday & gift seasonal,Holiday & gift seasonal
+29 -> 33,29,33,0.136,0.55,2.188,0.55,0.542,3.339,0.094,True,Seasonal & promo mid-tier,Seasonal & promo mid-tier
+29 -> 22,29,22,0.14,0.567,2.188,0.542,0.567,3.202,0.099,True,Seasonal & promo mid-tier,Seasonal & promo mid-tier
+54 -> 59,54,59,0.139,0.623,2.184,0.623,0.486,2.353,0.092,True,,Extreme seasonal / clearance
+18 -> 55,18,55,0.135,0.572,2.184,0.572,0.515,2.011,0.093,True,Extreme seasonal / clearance,Holiday & gift seasonal
+22 -> 27,22,27,0.148,0.572,2.18,0.572,0.565,2.592,0.101,True,Seasonal & promo mid-tier,Seasonal & promo mid-tier
+55 -> 27,55,27,0.15,0.572,2.179,0.57,0.572,2.244,0.092,True,Holiday & gift seasonal,Seasonal & promo mid-tier
+27 -> 72,27,72,0.161,0.613,2.173,0.613,0.57,2.258,0.112,True,Seasonal & promo mid-tier,Holiday & gift seasonal
+29 -> 24,29,24,0.136,0.548,2.167,0.537,0.548,3.303,0.094,True,Seasonal & promo mid-tier,Seasonal & promo mid-tier
+72 -> 5,72,5,0.18,0.639,2.154,0.607,0.639,1.964,0.138,True,Holiday & gift seasonal,Holiday & gift seasonal
+97 -> 81,97,81,0.189,0.646,2.147,0.63,0.646,2.222,0.201,True,Everyday core,Everyday core
+33 -> 23,33,23,0.146,0.579,2.144,0.539,0.579,2.526,0.097,True,Seasonal & promo mid-tier,Everyday core
+71 -> 22,71,22,0.137,0.553,2.133,0.529,0.553,2.788,0.087,True,Seasonal & promo mid-tier,Seasonal & promo mid-tier
+36 -> 34,36,34,0.131,0.528,2.123,0.525,0.528,3.677,0.097,True,Seasonal & promo mid-tier,Everyday core
+27 -> 28,27,28,0.159,0.604,2.115,0.604,0.555,2.192,0.114,True,Seasonal & promo mid-tier,Seasonal & promo mid-tier
+33 -> 26,33,26,0.142,0.566,2.109,0.531,0.566,2.533,0.096,True,Seasonal & promo mid-tier,Seasonal & promo mid-tier
+24 -> 23,24,23,0.144,0.569,2.106,0.533,0.569,2.438,0.095,True,Seasonal & promo mid-tier,Everyday core
+22 -> 72,22,72,0.154,0.594,2.106,0.594,0.545,2.152,0.101,True,Seasonal & promo mid-tier,Holiday & gift seasonal
+35 -> 56,35,56,0.142,0.575,2.098,0.575,0.519,2.507,0.093,True,Everyday core,Everyday core
+29 -> 55,29,55,0.136,0.548,2.094,0.548,0.519,2.613,0.086,True,Seasonal & promo mid-tier,Holiday & gift seasonal

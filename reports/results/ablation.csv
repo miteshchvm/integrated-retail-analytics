@@ -1,0 +1,7 @@
+Feature set,Features,MAE,RMSE,WMAE,WAPE (%),WMAE delta vs main,WMAE delta (%)
+F1 origin-safe - main model,24,1223.1,2558.3,1243.6,7.57,0.0,0.0
+"F1 minus lagged external (CPI, unemployment, fuel, temperature)",20,1225.5,2567.5,1248.0,7.59,4.4,0.35
+F1 minus lagged markdown,23,1219.1,2544.5,1239.7,7.55,-3.9,-0.31
+F2 full current-week external + markdown,34,1229.9,2551.0,1249.9,7.62,6.3,0.51
+F2 minus current-week external,30,1232.1,2561.6,1250.9,7.63,7.4,0.59
+F2 minus current-week markdown,28,1219.6,2546.8,1241.2,7.55,-2.4,-0.19

@@ -1,0 +1,8 @@
+Feature,Kruskal-Wallis H,p-value
+Avg weekly sales,31.6,0.0
+"Sales per 1,000 sq ft",22.41,5e-05
+Matched-wk growth 2012 vs 2011 (%),2.25,0.52172
+Weekly sales CV,21.75,7e-05
+Holiday lift (%),19.86,0.00018
+Markdown per $1M sales,32.47,0.0
+Avg unemployment (%),11.64,0.00872

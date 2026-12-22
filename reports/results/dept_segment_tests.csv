@@ -1,0 +1,6 @@
+Feature,Kruskal-Wallis H,p-value
+avg_weekly_total,31.17,1e-06
+cv_weekly,24.28,2.2e-05
+dec_index,33.06,0.0
+holiday_lift,34.95,0.0
+md_corr,23.95,2.6e-05

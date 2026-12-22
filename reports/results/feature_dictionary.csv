@@ -1,0 +1,11 @@
+Group,Feature(s),Definition,When available,Usage in main model
+Calendar,"week, month, quarter, week_sin, week_cos",Week-of-year and annual Fourier terms,Known in advance,Origin-safe
+Calendar,"IsHoliday, holiday_type",Holiday flag and type (Super Bowl / Labor Day / Thanksgiving / Christmas),Known in advance,Origin-safe
+Store format,"Size, Type, Store, Dept","Floor area, format, store ID and department ID",Known in advance,Origin-safe
+Autoregressive,"lag_1, lag_2, lag_3, lag_4",Sales 1-4 weeks before the target week,Observed history,Origin-safe
+Autoregressive,"lag_52, lag_53",Sales 52 and 53 weeks before the target week (annual echo),Observed history,Origin-safe
+Autoregressive,"roll_mean_4, roll_mean_13, roll_std_13",Rolling mean (4 and 13 weeks) and SD (13 weeks) ending the week before target,Observed history,Origin-safe
+Markdown,"MarkDown1..5, total_markdown",Same-week markdown spend by category and total,Promotion calendar,Target-week only
+Markdown,total_markdown_lag1,Total markdown one week before target,Observed history,Origin-safe
+External,"Temperature, Fuel_Price, CPI, Unemployment",Same-week weather and economic indicators,Weather forecast / macro release (CPI & unemployment published with a lag),Target-week only
+External,"Temperature_lag1, Fuel_Price_lag1, CPI_lag1, Unemployment_lag1",Lagged external indicators (one week before target),Observed history,Origin-safe

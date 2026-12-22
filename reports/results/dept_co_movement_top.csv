@@ -1,0 +1,21 @@
+A,B,residual_corr,both_segments
+46,82,0.979,Everyday core | Everyday core
+7,14,0.914,Holiday & gift seasonal | Seasonal & promo mid-tier
+92,90,0.912,Everyday core | Everyday core
+7,21,0.905,Holiday & gift seasonal | Seasonal & promo mid-tier
+7,82,0.901,Holiday & gift seasonal | Everyday core
+7,46,0.891,Holiday & gift seasonal | Everyday core
+21,82,0.881,Seasonal & promo mid-tier | Everyday core
+2,46,0.877,Everyday core | Everyday core
+46,21,0.864,Everyday core | Seasonal & promo mid-tier
+2,21,0.861,Everyday core | Seasonal & promo mid-tier
+2,82,0.858,Everyday core | Everyday core
+2,8,0.852,Everyday core | Everyday core
+95,81,0.85,Everyday core | Everyday core
+14,21,0.831,Seasonal & promo mid-tier | Seasonal & promo mid-tier
+92,95,0.83,Everyday core | Everyday core
+92,81,0.825,Everyday core | Everyday core
+8,21,0.822,Everyday core | Seasonal & promo mid-tier
+95,90,0.793,Everyday core | Everyday core
+13,40,0.793,Everyday core | Everyday core
+14,82,0.791,Seasonal & promo mid-tier | Everyday core

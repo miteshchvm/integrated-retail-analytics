@@ -1,0 +1,152 @@
+{
+  "project": "Integrated Retail Analytics for Store Optimization and Demand Forecasting",
+  "project_id": 97,
+  "module": "Module 8: Advanced Machine Learning",
+  "author": "Mitesh Chavan",
+  "date": "December 2026",
+  "github": "https://github.com/miteshchvm/integrated-retail-analytics",
+  "model_type": "Random Forest RF-3 (100 trees, depth 18, leaf 10, mtry 0.6)",
+  "model_class": "sklearn.ensemble.RandomForestRegressor",
+  "target": "Weekly_Sales (USD, raw; negative returns retained)",
+  "features": [
+    "Store",
+    "Dept",
+    "store_type_code",
+    "Size",
+    "week",
+    "month",
+    "IsHoliday",
+    "holiday_type_code",
+    "week_sin",
+    "week_cos",
+    "lag_1",
+    "lag_2",
+    "lag_3",
+    "lag_4",
+    "lag_52",
+    "lag_53",
+    "roll_mean_4",
+    "roll_mean_13",
+    "roll_std_13",
+    "Temperature_lag1",
+    "Fuel_Price_lag1",
+    "CPI_lag1",
+    "Unemployment_lag1",
+    "total_markdown_lag1"
+  ],
+  "feature_groups": {
+    "calendar_and_context": [
+      "Store",
+      "Dept",
+      "store_type_code",
+      "Size",
+      "week",
+      "month",
+      "IsHoliday",
+      "holiday_type_code",
+      "week_sin",
+      "week_cos"
+    ],
+    "autoregressive": [
+      "lag_1",
+      "lag_2",
+      "lag_3",
+      "lag_4",
+      "lag_52",
+      "lag_53",
+      "roll_mean_4",
+      "roll_mean_13",
+      "roll_std_13"
+    ],
+    "lagged_external": [
+      "Temperature_lag1",
+      "Fuel_Price_lag1",
+      "CPI_lag1",
+      "Unemployment_lag1"
+    ],
+    "lagged_markdown": [
+      "total_markdown_lag1"
+    ]
+  },
+  "hyperparameters": {
+    "n_estimators": 100,
+    "max_depth": 18,
+    "min_samples_leaf": 10,
+    "max_features": 0.6
+  },
+  "training": {
+    "rows": 185611,
+    "all_rows_including_no_history": 344667,
+    "period": [
+      "2010-02-05",
+      "2012-04-27"
+    ],
+    "weeks": 117
+  },
+  "validation": {
+    "rows": 37717,
+    "period": [
+      "2012-02-03",
+      "2012-04-27"
+    ],
+    "wmae": 1544.2,
+    "selection_rule": "lowest validation WMAE among F1 models whose compressed artifact is <= 40.0 MB"
+  },
+  "holdout": {
+    "rows": 75472,
+    "weeks": 26,
+    "period": [
+      "2012-05-04",
+      "2012-10-26"
+    ],
+    "metrics": {
+      "MAE": 1223.1,
+      "RMSE": 2558.3,
+      "WMAE": 1243.6,
+      "WAPE": 7.57,
+      "R2": 0.9866
+    },
+    "baseline_last_value": {
+      "MAE": 1574.3,
+      "RMSE": 3474.2,
+      "WMAE": 1651.6,
+      "WAPE": 9.75,
+      "R2": 0.9754
+    },
+    "baseline_seasonal_naive": {
+      "MAE": 1770.6,
+      "RMSE": 3633.3,
+      "WMAE": 1780.6,
+      "WAPE": 10.97,
+      "R2": 0.9731
+    },
+    "wmae_improvement_vs_last_pct": 24.7,
+    "wmae_improvement_vs_snaive_pct": 30.2
+  },
+  "artifact": {
+    "path": "models/best_model.joblib",
+    "size_mb": 35.2,
+    "serialization": "joblib, compress=3"
+  },
+  "companion_files": {
+    "model_comparison": "models/model_comparison.csv",
+    "holdout_predictions": "models/holdout_predictions.csv (written by the notebook, not published)",
+    "feature_importance": "models/feature_importance.csv",
+    "sample_features": "models/sample_features.csv"
+  },
+  "usage": "import joblib; model = joblib.load('models/best_model.joblib'); model.predict(df[metadata['features']])",
+  "environment": {
+    "python": "3.13.5",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "scikit-learn": "1.10.0",
+    "statsmodels": "0.15.0"
+  },
+  "run_date": "2026-12-22",
+  "limitations": [
+    "Holdout ends 2012-10-26 and contains no Thanksgiving or pre-Christmas weeks. In a separate Nov-Dec 2011 backtest the same configuration lost to repeating last year's sales; do not use it alone for peak planning.",
+    "Requires 52 weeks of series history; 1,431 holdout rows (1.9%) without it are excluded (use F0 or a department prior for cold start).",
+    "Origin-safe by design: uses lagged external and markdown values only; do not feed future actuals.",
+    "Point forecasts only; no prediction intervals."
+  ]
+}

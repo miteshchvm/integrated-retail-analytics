@@ -1,0 +1,1407 @@
+{
+  "data": {
+    "sales_rows": 421570,
+    "feature_rows": 8190,
+    "stores": 45,
+    "weeks": 143,
+    "future_weeks": 39,
+    "series": 3331,
+    "depts": 81,
+    "start": "2010-02-05",
+    "end": "2012-10-26",
+    "holiday_weeks": 10,
+    "neg_rows": 1285,
+    "neg_share_pct": 0.3,
+    "zero_rows": 73,
+    "md_rows": 2295,
+    "md_share_pct": 35.7,
+    "md_start": "2011-11-11",
+    "cpi_missing_in_window": 0,
+    "future_features_start": "2012-11-02",
+    "future_features_end": "2013-07-26",
+    "total_sales_bn": 6.74
+  },
+  "eda": {
+    "chain_mean_m": 47.11,
+    "chain_peak_date": "2010-12-24",
+    "chain_peak_m": 80.9,
+    "chain_trough_date": "2011-01-28",
+    "chain_trough_m": 39.6,
+    "weekly_min_m": 39.6,
+    "weekly_max_m": 80.9,
+    "prechristmas": {
+      "2010-12-24": {
+        "sales_m": 80.9,
+        "lift_pct": 58.3
+      },
+      "2011-12-23": {
+        "sales_m": 77.0,
+        "lift_pct": 45.1
+      }
+    },
+    "month_index": {
+      "Jan": 0.86,
+      "Feb": 0.99,
+      "Mar": 0.95,
+      "Apr": 0.97,
+      "May": 0.97,
+      "Jun": 1.01,
+      "Jul": 0.98,
+      "Aug": 0.99,
+      "Sep": 0.93,
+      "Oct": 0.94,
+      "Nov": 1.09,
+      "Dec": 1.22
+    },
+    "dec_index_chain": 1.22,
+    "jan_index_chain": 0.86,
+    "holiday_chain_lift": {
+      "12 Feb 2010": -1.4,
+      "10 Sep 2010": 1.1,
+      "26 Nov 2010": 38.5,
+      "31 Dec 2010": -34.6,
+      "11 Feb 2011": -0.2,
+      "09 Sep 2011": 4.9,
+      "25 Nov 2011": 39.0,
+      "30 Dec 2011": -24.5,
+      "10 Feb 2012": 3.9,
+      "07 Sep 2012": 5.8
+    },
+    "thanksgiving_lift": {
+      "26 Nov 2010": 38.5,
+      "25 Nov 2011": 39.0
+    },
+    "christmas_lift": {
+      "31 Dec 2010": -34.6,
+      "30 Dec 2011": -24.5
+    },
+    "sales_median": 7612.03,
+    "sales_mean": 15981.26,
+    "sales_max": 693099.36,
+    "sales_min": -4988.94,
+    "size_sales_pearson": 0.846,
+    "type_counts": {
+      "A": 22,
+      "B": 17,
+      "C": 6
+    },
+    "type_sizes": {
+      "A": {
+        "mean": 177247,
+        "min": 39690,
+        "max": 219622
+      },
+      "B": {
+        "mean": 101190,
+        "min": 34875,
+        "max": 140167
+      },
+      "C": {
+        "mean": 40541,
+        "min": 39690,
+        "max": 42988
+      }
+    },
+    "top_depts": [
+      {
+        "dept": 92,
+        "sales_m": 483.9,
+        "share_pct": 7.2
+      },
+      {
+        "dept": 95,
+        "sales_m": 449.3,
+        "share_pct": 6.7
+      },
+      {
+        "dept": 38,
+        "sales_m": 393.1,
+        "share_pct": 5.8
+      },
+      {
+        "dept": 72,
+        "sales_m": 305.7,
+        "share_pct": 4.5
+      },
+      {
+        "dept": 90,
+        "sales_m": 291.1,
+        "share_pct": 4.3
+      },
+      {
+        "dept": 40,
+        "sales_m": 288.9,
+        "share_pct": 4.3
+      },
+      {
+        "dept": 2,
+        "sales_m": 280.6,
+        "share_pct": 4.2
+      },
+      {
+        "dept": 91,
+        "sales_m": 216.8,
+        "share_pct": 3.2
+      }
+    ],
+    "top12_dept_share_pct": 51.3,
+    "store_total_min_m": 37.2,
+    "store_total_max_m": 301.4
+  },
+  "timeseries": {
+    "week51_mean_m": 79.0,
+    "week47_mean_m": 66.2,
+    "week52_mean_m": 43.2,
+    "week4_mean_m": 39.6,
+    "profile_peak_week": 51,
+    "profile_trough_week": 4,
+    "profile_peak_m": 79.0,
+    "profile_trough_m": 39.6,
+    "trend_start_m": 46.4,
+    "trend_end_m": 46.3,
+    "trend_min_m": 43.8,
+    "trend_max_m": 52.4,
+    "matched_yoy_2012_pct": 2.57,
+    "acf_lag1": 0.337,
+    "acf_lag52": 0.479,
+    "acf_lag53": 0.188,
+    "acf_diff_lag1": -0.412,
+    "acf_diff_lag4": 0.381
+  },
+  "external_desc": {
+    "CPI": {
+      "mean": 172.46,
+      "min": 167.55,
+      "max": 177.99
+    },
+    "Unemployment": {
+      "mean": 7.83,
+      "min": 6.72,
+      "max": 8.62
+    },
+    "Fuel_Price": {
+      "mean": 3.41,
+      "min": 2.67,
+      "max": 4.0
+    },
+    "Temperature": {
+      "mean": 59.36,
+      "min": 30.48,
+      "max": 82.18
+    },
+    "cpi_missing_future_weeks": 13
+  },
+  "features": {
+    "frame_rows": 421570,
+    "frame_cols": 40,
+    "lag_available_rows": 261083,
+    "lag_missing_rows": 160487,
+    "holiday_types": {
+      "Super Bowl": 8895,
+      "Labor Day": 8861,
+      "Thanksgiving": 5959,
+      "Christmas": 5946
+    },
+    "corr_lag1": 0.95,
+    "corr_lag52": 0.979,
+    "corr_markdown": 0.074,
+    "corr_cpi": -0.018,
+    "corr_unemp": -0.031
+  },
+  "anomaly": {
+    "rows_with_base": 260720,
+    "holiday_share_all_pct": 6.6,
+    "peak_share_all_pct": 12.7,
+    "D1_flags": 4415,
+    "D1_rate": 10.5,
+    "D1_holiday_share": 16.7,
+    "D1_peak_share": 60.9,
+    "D2_flags": 1564,
+    "D2_rate": 3.7,
+    "D2_holiday_share": 15.3,
+    "D2_peak_share": 21.5,
+    "D2_on_holiday_rows": 240,
+    "D3_flags": 2608,
+    "D3_holiday_share": 95.6,
+    "D3_peak_share": 81.2,
+    "D2_D3_overlap_pct": 7.8,
+    "D1_D2_overlap_pct": 7.8,
+    "causes": {
+      "Unexplained deviation": 1050,
+      "Holiday week": 236,
+      "Heavy markdown week": 194,
+      "Returns / zero sales": 45,
+      "Low-volume series": 39
+    },
+    "cause_share": {
+      "Unexplained deviation": 67.1,
+      "Holiday week": 15.1,
+      "Heavy markdown week": 12.4,
+      "Returns / zero sales": 2.9,
+      "Low-volume series": 2.5
+    },
+    "md_p75": 22576.0,
+    "top_case": {
+      "store": 18,
+      "dept": 98,
+      "date": "2011-04-15",
+      "sales": 16.72,
+      "base": 581.33,
+      "ratio": 0.03
+    },
+    "winsorized_rows": 3638,
+    "winsorized_share_pct": 0.86,
+    "negative_rows": 1358,
+    "low_volume_rows": 11436,
+    "negative_share_of_D2": 2.9,
+    "holiday_share_of_D2": 15.3
+  },
+  "seg_store": {
+    "k": 4,
+    "silhouette": 0.194,
+    "davies_bouldin": 1.479,
+    "calinski_harabasz": 16.5,
+    "ari_k4": 0.554,
+    "ari_k3": 0.555,
+    "ari_k5": 0.629,
+    "sil_k2": 0.436,
+    "sil_k3": 0.257,
+    "pca_var_pc1": 44.8,
+    "pca_var_pc2": 13.8,
+    "segments": {
+      "Flagship anchors": {
+        "stores": 10,
+        "avg_size_sqft": 183148.1,
+        "avg_weekly_sales": 1833723.77,
+        "sales_per_1000sqft": 10307.01,
+        "growth_pct": 1.93,
+        "cv_weekly": 0.14,
+        "holiday_lift_pct": 2.61,
+        "md_per_m_sales": 7319.01,
+        "avg_unemployment": 7.05
+      },
+      "Mainstream mid-market": {
+        "stores": 18,
+        "avg_size_sqft": 150005.0,
+        "avg_weekly_sales": 1004333.17,
+        "sales_per_1000sqft": 6936.84,
+        "growth_pct": 3.76,
+        "cv_weekly": 0.13,
+        "holiday_lift_pct": 3.26,
+        "md_per_m_sales": 9713.54,
+        "avg_unemployment": 7.26
+      },
+      "Holiday-dependent value stores": {
+        "stores": 8,
+        "avg_size_sqft": 121391.12,
+        "avg_weekly_sales": 853302.19,
+        "sales_per_1000sqft": 7191.05,
+        "growth_pct": 1.41,
+        "cv_weekly": 0.18,
+        "holiday_lift_pct": 8.5,
+        "md_per_m_sales": 11760.21,
+        "avg_unemployment": 9.53
+      },
+      "Small efficient everyday stores": {
+        "stores": 9,
+        "avg_size_sqft": 40026.89,
+        "avg_weekly_sales": 430196.35,
+        "sales_per_1000sqft": 10736.32,
+        "growth_pct": 3.77,
+        "cv_weekly": 0.09,
+        "holiday_lift_pct": -0.32,
+        "md_per_m_sales": 2987.32,
+        "avg_unemployment": 8.33
+      }
+    },
+    "tests": {
+      "Avg weekly sales": 0.0,
+      "Sales per 1,000 sq ft": 5e-05,
+      "Matched-wk growth 2012 vs 2011 (%)": 0.52172,
+      "Weekly sales CV": 7e-05,
+      "Holiday lift (%)": 0.00018,
+      "Markdown per $1M sales": 0.0,
+      "Avg unemployment (%)": 0.00872
+    },
+    "types_by_segment": {
+      "Flagship anchors": {
+        "A": 8,
+        "B": 2
+      },
+      "Mainstream mid-market": {
+        "A": 11,
+        "B": 7
+      },
+      "Holiday-dependent value stores": {
+        "B": 7,
+        "A": 1
+      },
+      "Small efficient everyday stores": {
+        "C": 6,
+        "A": 2,
+        "B": 1
+      }
+    }
+  },
+  "seg_dept": {
+    "depts_kept": 70,
+    "depts_total": 81,
+    "excluded_depts": [
+      39,
+      43,
+      45,
+      47,
+      50,
+      51,
+      54,
+      65,
+      77,
+      78,
+      99
+    ],
+    "share_kept_pct": 99.8,
+    "silhouette": 0.243,
+    "davies_bouldin": 1.237,
+    "calinski_harabasz": 27.6,
+    "ari": 0.737,
+    "segments": {
+      "Everyday core": {
+        "depts": 35,
+        "avg_weekly_total": 1024900.61,
+        "share_of_sales_pct": 76.14,
+        "cv_weekly": 0.2,
+        "dec_index": 1.05,
+        "nov_index": 0.94,
+        "holiday_lift_pct": -4.12,
+        "md_corr": -0.08,
+        "growth_pct": 2.74
+      },
+      "Holiday & gift seasonal": {
+        "depts": 5,
+        "avg_weekly_total": 958323.35,
+        "share_of_sales_pct": 10.17,
+        "cv_weekly": 0.62,
+        "dec_index": 2.22,
+        "nov_index": 1.78,
+        "holiday_lift_pct": 66.17,
+        "md_corr": 0.28,
+        "growth_pct": -6.42
+      },
+      "Seasonal & promo mid-tier": {
+        "depts": 28,
+        "avg_weekly_total": 217184.01,
+        "share_of_sales_pct": 12.91,
+        "cv_weekly": 0.28,
+        "dec_index": 1.43,
+        "nov_index": 1.15,
+        "holiday_lift_pct": 11.19,
+        "md_corr": 0.09,
+        "growth_pct": 2.15
+      },
+      "Extreme seasonal / clearance": {
+        "depts": 2,
+        "avg_weekly_total": 143838.75,
+        "share_of_sales_pct": 0.61,
+        "cv_weekly": 1.44,
+        "dec_index": 4.73,
+        "nov_index": 1.7,
+        "holiday_lift_pct": 104.83,
+        "md_corr": 0.16,
+        "growth_pct": -6.7
+      }
+    },
+    "dept_lists": {
+      "Everyday core": "1, 2, 3, 4, 8, 9, 10, 11, 12, 13, 16, 23, 25, 30, 34, 35, 38, 40, 42, 46, 49, 56, 67, 79, 80, 81, 82, 90, 91, 92, 93, 94, 95, 96, 97",
+      "Holiday & gift seasonal": "5, 6, 7, 55, 72",
+      "Seasonal & promo mid-tier": "14, 17, 19, 20, 21, 22, 24, 26, 27, 28, 29, 31, 32, 33, 36, 37, 41, 44, 48, 52, 58, 60, 71, 74, 83, 85, 87, 98",
+      "Extreme seasonal / clearance": "18, 59"
+    },
+    "tests": {
+      "avg_weekly_total": 1e-06,
+      "cv_weekly": 2.2e-05,
+      "dec_index": 0.0,
+      "holiday_lift": 0.0,
+      "md_corr": 2.6e-05
+    }
+  },
+  "basket": {
+    "store_weeks": 6435,
+    "depts_total": 81,
+    "avg_basket_size": 19.7,
+    "pairs_all": 2278,
+    "pairs_min_support": 0.05,
+    "discovery_pairs": 2329,
+    "validation_pairs": 2044,
+    "top50_n": 50,
+    "replicated_n": 49,
+    "replication_rate_pct": 98.0,
+    "median_lift_disc": 2.1,
+    "median_lift_val": 2.14,
+    "lift_corr": 0.5,
+    "top_item_share_pct": 30.1,
+    "top_rules": [
+      {
+        "rule": "33 -> 24",
+        "support_pct": 20.4,
+        "confidence_pct": 80.9,
+        "lift": 3.2,
+        "validation_lift": 4.49
+      },
+      {
+        "rule": "18 -> 1",
+        "support_pct": 18.4,
+        "confidence_pct": 78.0,
+        "lift": 2.6,
+        "validation_lift": 2.67
+      },
+      {
+        "rule": "90 -> 92",
+        "support_pct": 23.0,
+        "confidence_pct": 76.5,
+        "lift": 2.55,
+        "validation_lift": 2.66
+      },
+      {
+        "rule": "35 -> 34",
+        "support_pct": 14.8,
+        "confidence_pct": 59.9,
+        "lift": 2.41,
+        "validation_lift": 3.65
+      },
+      {
+        "rule": "55 -> 5",
+        "support_pct": 18.4,
+        "confidence_pct": 70.3,
+        "lift": 2.37,
+        "validation_lift": 2.14
+      },
+      {
+        "rule": "18 -> 27",
+        "support_pct": 14.7,
+        "confidence_pct": 62.2,
+        "lift": 2.37,
+        "validation_lift": 2.36
+      },
+      {
+        "rule": "56 -> 16",
+        "support_pct": 19.5,
+        "confidence_pct": 71.3,
+        "lift": 2.37,
+        "validation_lift": 2.14
+      },
+      {
+        "rule": "18 -> 26",
+        "support_pct": 14.7,
+        "confidence_pct": 62.4,
+        "lift": 2.32,
+        "validation_lift": 2.14
+      }
+    ],
+    "top_triples": [
+      {
+        "triple": "2 + 4 + 13",
+        "support_pct": 14.7,
+        "lift": 5.41
+      },
+      {
+        "triple": "2 + 4 + 95",
+        "support_pct": 14.6,
+        "lift": 5.38
+      },
+      {
+        "triple": "4 + 13 + 95",
+        "support_pct": 13.1,
+        "lift": 4.81
+      },
+      {
+        "triple": "2 + 13 + 95",
+        "support_pct": 13.0,
+        "lift": 4.8
+      },
+      {
+        "triple": "2 + 4 + 40",
+        "support_pct": 11.7,
+        "lift": 4.31
+      }
+    ],
+    "top_comovement": [
+      {
+        "pair": "46-82",
+        "corr": 0.98
+      },
+      {
+        "pair": "7-14",
+        "corr": 0.91
+      },
+      {
+        "pair": "92-90",
+        "corr": 0.91
+      },
+      {
+        "pair": "7-21",
+        "corr": 0.91
+      },
+      {
+        "pair": "7-82",
+        "corr": 0.9
+      }
+    ]
+  },
+  "external": {
+    "unemp_change_growth_rho": -0.306,
+    "unemp_change_growth_p": 0.0409,
+    "unemp_change_growth_pearson": -0.25,
+    "temp_persqft_rho": 0.302,
+    "temp_persqft_p": 0.0438,
+    "temp_dec_rho": -0.409,
+    "temp_dec_p": 0.0053,
+    "chain_yoy_cpi_r": 0.396,
+    "chain_yoy_unemp_r": -0.352,
+    "chain_yoy_fuel_r": 0.042,
+    "chain_yoy_temp_r": -0.035,
+    "temp_negative_depts": 48,
+    "temp_total_depts": 81,
+    "temp_cold_top": [
+      [
+        28,
+        -0.78
+      ],
+      [
+        27,
+        -0.59
+      ],
+      [
+        40,
+        -0.52
+      ],
+      [
+        18,
+        -0.49
+      ],
+      [
+        55,
+        -0.49
+      ],
+      [
+        5,
+        -0.47
+      ]
+    ],
+    "temp_warm_top": [
+      [
+        96,
+        0.54
+      ],
+      [
+        16,
+        0.56
+      ],
+      [
+        42,
+        0.62
+      ],
+      [
+        95,
+        0.74
+      ],
+      [
+        9,
+        0.78
+      ],
+      [
+        12,
+        0.85
+      ]
+    ]
+  },
+  "markdown": {
+    "store_week_beta": 0.64,
+    "store_week_se": 0.214,
+    "store_week_t": 3.0,
+    "store_week_p": 0.0028,
+    "within_r2": 0.0041,
+    "holiday_md": 36588.0,
+    "nonholiday_md": 15956.0,
+    "holiday_sales": 1172086.0,
+    "nonholiday_sales": 1058507.0,
+    "n_depts": 69,
+    "positive": 33,
+    "median_elasticity": -0.0009,
+    "top_positive": [
+      {
+        "dept": 59,
+        "elasticity": 0.243
+      },
+      {
+        "dept": 18,
+        "elasticity": 0.224
+      },
+      {
+        "dept": 72,
+        "elasticity": 0.183
+      },
+      {
+        "dept": 5,
+        "elasticity": 0.156
+      },
+      {
+        "dept": 55,
+        "elasticity": 0.15
+      },
+      {
+        "dept": 6,
+        "elasticity": 0.129
+      }
+    ],
+    "top_negative": [
+      {
+        "dept": 9,
+        "elasticity": -0.048
+      },
+      {
+        "dept": 35,
+        "elasticity": -0.048
+      },
+      {
+        "dept": 85,
+        "elasticity": -0.062
+      },
+      {
+        "dept": 56,
+        "elasticity": -0.163
+      },
+      {
+        "dept": 16,
+        "elasticity": -0.197
+      }
+    ],
+    "md_by_segment": [
+      {
+        "segment": "Flagship anchors",
+        "avg_markdown_per_store_week": 26569.84,
+        "markdown_pct_of_sales": 1.43
+      },
+      {
+        "segment": "Mainstream mid-market",
+        "avg_markdown_per_store_week": 19309.94,
+        "markdown_pct_of_sales": 1.86
+      },
+      {
+        "segment": "Holiday-dependent value stores",
+        "avg_markdown_per_store_week": 19398.44,
+        "markdown_pct_of_sales": 2.27
+      },
+      {
+        "segment": "Small efficient everyday stores",
+        "avg_markdown_per_store_week": 2486.46,
+        "markdown_pct_of_sales": 0.57
+      }
+    ]
+  },
+  "forecast": {
+    "cutoff": "2012-04-27",
+    "val_start": "2012-02-03",
+    "holdout_start": "2012-05-04",
+    "holdout_end": "2012-10-26",
+    "holdout_weeks": 26,
+    "train_all_rows": 344667,
+    "train_rows": 185611,
+    "val_rows": 37717,
+    "holdout_rows": 75472,
+    "holdout_rows_dropped_no_history": 1431,
+    "val_baseline_last": 1976.8,
+    "val_baseline_snaive": 2102.2,
+    "selected_model": "Random Forest RF-3 (100 trees, depth 18, leaf 10, mtry 0.6)",
+    "selected_kind": "rf3",
+    "val_wmae_selected": 1544.2,
+    "artifact_limit_mb": 40.0,
+    "size_mb_selected": 30.2,
+    "val_best_unconstrained": {
+      "model": "Random Forest RF-1 (160 trees, depth 20, leaf 3, mtry 0.7)",
+      "wmae": 1540.7,
+      "size_mb": 124.2
+    },
+    "main": {
+      "MAE": 1223.1,
+      "RMSE": 2558.3,
+      "WMAE": 1243.6,
+      "WAPE": 7.57,
+      "R2": 0.9866
+    },
+    "baseline_last": {
+      "MAE": 1574.3,
+      "RMSE": 3474.2,
+      "WMAE": 1651.6,
+      "WAPE": 9.75,
+      "R2": 0.9754
+    },
+    "baseline_snaive": {
+      "MAE": 1770.6,
+      "RMSE": 3633.3,
+      "WMAE": 1780.6,
+      "WAPE": 10.97,
+      "R2": 0.9731
+    },
+    "wmae_improvement_vs_last_pct": 24.7,
+    "wmae_improvement_vs_snaive_pct": 30.2,
+    "mae_improvement_vs_last_pct": 22.3,
+    "ablation": [
+      {
+        "Feature set": "F1 origin-safe - main model",
+        "Features": 24,
+        "MAE": 1223.1,
+        "RMSE": 2558.3,
+        "WMAE": 1243.6,
+        "WAPE (%)": 7.57,
+        "WMAE delta vs main": 0.0,
+        "WMAE delta (%)": 0.0
+      },
+      {
+        "Feature set": "F1 minus lagged external (CPI, unemployment, fuel, temperature)",
+        "Features": 20,
+        "MAE": 1225.5,
+        "RMSE": 2567.5,
+        "WMAE": 1248.0,
+        "WAPE (%)": 7.59,
+        "WMAE delta vs main": 4.4,
+        "WMAE delta (%)": 0.35
+      },
+      {
+        "Feature set": "F1 minus lagged markdown",
+        "Features": 23,
+        "MAE": 1219.1,
+        "RMSE": 2544.5,
+        "WMAE": 1239.7,
+        "WAPE (%)": 7.55,
+        "WMAE delta vs main": -3.9,
+        "WMAE delta (%)": -0.31
+      },
+      {
+        "Feature set": "F2 full current-week external + markdown",
+        "Features": 34,
+        "MAE": 1229.9,
+        "RMSE": 2551.0,
+        "WMAE": 1249.9,
+        "WAPE (%)": 7.62,
+        "WMAE delta vs main": 6.3,
+        "WMAE delta (%)": 0.51
+      },
+      {
+        "Feature set": "F2 minus current-week external",
+        "Features": 30,
+        "MAE": 1232.1,
+        "RMSE": 2561.6,
+        "WMAE": 1250.9,
+        "WAPE (%)": 7.63,
+        "WMAE delta vs main": 7.4,
+        "WMAE delta (%)": 0.59
+      },
+      {
+        "Feature set": "F2 minus current-week markdown",
+        "Features": 28,
+        "MAE": 1219.6,
+        "RMSE": 2546.8,
+        "WMAE": 1241.2,
+        "WAPE (%)": 7.55,
+        "WMAE delta vs main": -2.4,
+        "WMAE delta (%)": -0.19
+      }
+    ],
+    "anomaly_handling": [
+      {
+        "Training target / rows": "Raw target (main model)",
+        "Training rows": 185611,
+        "MAE": 1223.1,
+        "RMSE": 2558.3,
+        "WMAE": 1243.6,
+        "WAPE (%)": 7.57,
+        "WMAE delta vs raw": 0.0
+      },
+      {
+        "Training target / rows": "Winsorized target (non-holiday outliers capped at median + 8*MAD)",
+        "Training rows": 185611,
+        "MAE": 1238.5,
+        "RMSE": 2678.5,
+        "WMAE": 1254.6,
+        "WAPE (%)": 7.67,
+        "WMAE delta vs raw": 11.1
+      },
+      {
+        "Training target / rows": "Exclude D2 anomaly rows from training",
+        "Training rows": 184292,
+        "MAE": 1221.1,
+        "RMSE": 2550.8,
+        "WMAE": 1240.1,
+        "WAPE (%)": 7.56,
+        "WMAE delta vs raw": -3.5
+      }
+    ],
+    "horizon": [
+      {
+        "Horizon (weeks)": 1,
+        "Model": "RF-3 origin-safe",
+        "Rows": 75472,
+        "MAE": 1223.1,
+        "RMSE": 2558.3,
+        "WMAE": 1243.6,
+        "Last-known WMAE": 1651.6,
+        "Seasonal-naive WMAE": 1780.6,
+        "Fit time (s)": 5.3
+      },
+      {
+        "Horizon (weeks)": 2,
+        "Model": "RF-3 origin-safe",
+        "Rows": 75472,
+        "MAE": 1316.0,
+        "RMSE": 2694.0,
+        "WMAE": 1320.8,
+        "Last-known WMAE": 2005.7,
+        "Seasonal-naive WMAE": 1780.6,
+        "Fit time (s)": 5.6
+      },
+      {
+        "Horizon (weeks)": 4,
+        "Model": "RF-3 origin-safe",
+        "Rows": 75472,
+        "MAE": 1391.1,
+        "RMSE": 2813.2,
+        "WMAE": 1387.5,
+        "Last-known WMAE": 2071.7,
+        "Seasonal-naive WMAE": 1780.6,
+        "Fit time (s)": 6.2
+      }
+    ],
+    "chain_models": [
+      {
+        "Model": "Seasonal naive (lag 52)",
+        "MAE": 1181618.8,
+        "RMSE": 1455381.3,
+        "MAPE (%)": 2.5,
+        "Max abs error (%)": 6.62,
+        "Bias (%)": -2.0
+      },
+      {
+        "Model": "Holt-Winters ETS (additive trend + seasonal, period 52)",
+        "MAE": 945195.3,
+        "RMSE": 1151285.5,
+        "MAPE (%)": 2.01,
+        "Max abs error (%)": 5.59,
+        "Bias (%)": 0.65
+      },
+      {
+        "Model": "SARIMAX (1,0,1)(1,0,0,52), no external regressors",
+        "MAE": 3687510.9,
+        "RMSE": 3880581.8,
+        "MAPE (%)": 7.87,
+        "Max abs error (%)": 12.13,
+        "Bias (%)": -7.87
+      },
+      {
+        "Model": "SARIMAX (1,0,1)(1,0,0,52) + external regressors",
+        "MAE": 853597.7,
+        "RMSE": 1033393.8,
+        "MAPE (%)": 1.81,
+        "Max abs error (%)": 5.04,
+        "Bias (%)": -0.13
+      },
+      {
+        "Model": "Random Forest F1 aggregated from store-department forecasts",
+        "MAE": 855543.0,
+        "RMSE": 1150775.9,
+        "MAPE (%)": 1.82,
+        "Max abs error (%)": 5.95,
+        "Bias (%)": 0.11
+      }
+    ],
+    "store_week_wmae": 33995.8,
+    "store_week_mape": 3.31,
+    "chain_mape": 1.82,
+    "chain_bias_pct": 0.13,
+    "chain_max_abs_pct": 5.94,
+    "top10_error_share": 39.5,
+    "holiday_rows": 2909,
+    "holiday_wmae": 1376.7,
+    "nonholiday_wmae": 1216.9,
+    "median_abs_error": 499.7,
+    "top_error_depts": [
+      {
+        "dept": 38,
+        "share_pct": 7.0,
+        "wmae": 5515.0
+      },
+      {
+        "dept": 72,
+        "share_pct": 5.3,
+        "wmae": 4369.0
+      },
+      {
+        "dept": 92,
+        "share_pct": 4.7,
+        "wmae": 3869.0
+      },
+      {
+        "dept": 95,
+        "share_pct": 4.7,
+        "wmae": 3651.0
+      },
+      {
+        "dept": 11,
+        "share_pct": 3.4,
+        "wmae": 2547.0
+      },
+      {
+        "dept": 16,
+        "share_pct": 3.2,
+        "wmae": 2340.0
+      }
+    ],
+    "worst_rows": [
+      {
+        "Store": 13,
+        "Dept": 3,
+        "Date": "2012-09-07",
+        "Weekly_Sales": 114230.6,
+        "prediction": 42505.144542219605,
+        "abs_error": 71725.4554577804,
+        "IsHoliday": true,
+        "holiday_type": "Labor Day"
+      },
+      {
+        "Store": 14,
+        "Dept": 95,
+        "Date": "2012-08-24",
+        "Weekly_Sales": 113004.06,
+        "prediction": 176797.43630504052,
+        "abs_error": 63793.376305040525,
+        "IsHoliday": false,
+        "holiday_type": "None"
+      },
+      {
+        "Store": 14,
+        "Dept": 92,
+        "Date": "2012-08-24",
+        "Weekly_Sales": 145009.72,
+        "prediction": 203386.53334374502,
+        "abs_error": 58376.813343745016,
+        "IsHoliday": false,
+        "holiday_type": "None"
+      }
+    ],
+    "error_by_type": {
+      "A": {
+        "WMAE": 1489.5,
+        "WAPE (%)": 7.2,
+        "Share of absolute error (%)": 61.5
+      },
+      "B": {
+        "WMAE": 1090.9,
+        "WAPE (%)": 8.7,
+        "Share of absolute error (%)": 34.0
+      },
+      "C": {
+        "WMAE": 582.7,
+        "WAPE (%)": 5.5,
+        "Share of absolute error (%)": 4.5
+      }
+    },
+    "error_by_segment": {
+      "Flagship anchors": {
+        "Bias (%)": 0.6,
+        "WAPE (%)": 7.3
+      },
+      "Holiday-dependent value stores": {
+        "Bias (%)": -0.2,
+        "WAPE (%)": 9.2
+      },
+      "Mainstream mid-market": {
+        "Bias (%)": -0.4,
+        "WAPE (%)": 7.6
+      },
+      "Small efficient everyday stores": {
+        "Bias (%)": 0.2,
+        "WAPE (%)": 6.3
+      }
+    },
+    "importance_top": [
+      {
+        "feature": "lag_1",
+        "delta_mae": 8131.8
+      },
+      {
+        "feature": "lag_52",
+        "delta_mae": 5683.5
+      },
+      {
+        "feature": "roll_mean_4",
+        "delta_mae": 589.7
+      },
+      {
+        "feature": "lag_53",
+        "delta_mae": 104.3
+      },
+      {
+        "feature": "roll_mean_13",
+        "delta_mae": 100.0
+      },
+      {
+        "feature": "lag_4",
+        "delta_mae": 46.6
+      },
+      {
+        "feature": "lag_2",
+        "delta_mae": 39.7
+      },
+      {
+        "feature": "roll_std_13",
+        "delta_mae": 16.1
+      }
+    ]
+  },
+  "peak_backtest": {
+    "cutoff": "2011-10-28",
+    "start": "2011-11-04",
+    "end": "2011-12-30",
+    "train_rows": 110296,
+    "train_rows_all": 267184,
+    "test_rows": 26046,
+    "test_rows_dropped_no_history": 902,
+    "scores": [
+      {
+        "Horizon (weeks)": 1,
+        "Method": "Last value (lag 1)",
+        "Rows": 26046,
+        "MAE": 4962.3,
+        "WMAE": 7026.8,
+        "WAPE (%)": 25.96,
+        "Chain MAPE (%)": 20.33,
+        "Chain bias (%)": 3.34,
+        "Worst chain week (%)": 67.09
+      },
+      {
+        "Horizon (weeks)": 1,
+        "Method": "Same week last year (lag 52)",
+        "Rows": 26046,
+        "MAE": 2603.2,
+        "WMAE": 2691.7,
+        "WAPE (%)": 13.62,
+        "Chain MAPE (%)": 4.47,
+        "Chain bias (%)": -3.08,
+        "Worst chain week (%)": -11.62
+      },
+      {
+        "Horizon (weeks)": 1,
+        "Method": "Same week last year x recent chain growth",
+        "Rows": 26046,
+        "MAE": 2625.0,
+        "WMAE": 2773.4,
+        "WAPE (%)": 13.73,
+        "Chain MAPE (%)": 3.21,
+        "Chain bias (%)": -0.55,
+        "Worst chain week (%)": -13.86
+      },
+      {
+        "Horizon (weeks)": 1,
+        "Method": "Selected model (RF-3, F1), trained to Oct 2011",
+        "Rows": 26046,
+        "MAE": 2902.8,
+        "WMAE": 3971.6,
+        "WAPE (%)": 15.19,
+        "Chain MAPE (%)": 9.38,
+        "Chain bias (%)": -2.25,
+        "Worst chain week (%)": -23.97
+      },
+      {
+        "Horizon (weeks)": 1,
+        "Method": "RF-3, F1, training rows without 52-week history added",
+        "Rows": 26046,
+        "MAE": 2713.8,
+        "WMAE": 3733.6,
+        "WAPE (%)": 14.2,
+        "Chain MAPE (%)": 4.28,
+        "Chain bias (%)": -1.05,
+        "Worst chain week (%)": -11.73
+      },
+      {
+        "Horizon (weeks)": 4,
+        "Method": "Last known value (lag 4)",
+        "Rows": 26046,
+        "MAE": 4317.1,
+        "WMAE": 5098.6,
+        "WAPE (%)": 22.59,
+        "Chain MAPE (%)": 11.27,
+        "Chain bias (%)": -9.66,
+        "Worst chain week (%)": -31.04
+      },
+      {
+        "Horizon (weeks)": 4,
+        "Method": "Same week last year (lag 52)",
+        "Rows": 26046,
+        "MAE": 2603.2,
+        "WMAE": 2691.7,
+        "WAPE (%)": 13.62,
+        "Chain MAPE (%)": 4.47,
+        "Chain bias (%)": -3.08,
+        "Worst chain week (%)": -11.62
+      },
+      {
+        "Horizon (weeks)": 4,
+        "Method": "Selected model (RF-3), trained to Oct 2011",
+        "Rows": 26046,
+        "MAE": 2816.2,
+        "WMAE": 3480.0,
+        "WAPE (%)": 14.73,
+        "Chain MAPE (%)": 6.77,
+        "Chain bias (%)": -5.53,
+        "Worst chain week (%)": -21.37
+      }
+    ],
+    "weekly": [
+      {
+        "Date": "2011-11-04",
+        "actual": 48642528.81,
+        "model": 46971365.49,
+        "last_year": 45405382.33,
+        "last_week": 45837247.75,
+        "model_error_pct": -3.44,
+        "last_year_error_pct": -6.65,
+        "model_wape_pct": 9.39,
+        "last_year_wape_pct": 13.54,
+        "week_type": ""
+      },
+      {
+        "Date": "2011-11-11",
+        "actual": 48460981.65,
+        "model": 47499134.85,
+        "last_year": 45878574.94,
+        "last_week": 48644336.97,
+        "model_error_pct": -1.98,
+        "last_year_error_pct": -5.33,
+        "model_wape_pct": 9.81,
+        "last_year_wape_pct": 11.33,
+        "week_type": ""
+      },
+      {
+        "Date": "2011-11-18",
+        "actual": 46426854.62,
+        "model": 47069145.03,
+        "last_year": 44778236.36,
+        "last_week": 48461126.02,
+        "model_error_pct": 1.38,
+        "last_year_error_pct": -3.55,
+        "model_wape_pct": 7.86,
+        "last_year_wape_pct": 10.59,
+        "week_type": ""
+      },
+      {
+        "Date": "2011-11-25",
+        "actual": 66472764.72,
+        "model": 50540559.11,
+        "last_year": 64917478.23,
+        "last_week": 46429418.42,
+        "model_error_pct": -23.97,
+        "last_year_error_pct": -2.34,
+        "model_wape_pct": 28.13,
+        "last_year_wape_pct": 11.57,
+        "week_type": "Thanksgiving"
+      },
+      {
+        "Date": "2011-12-02",
+        "actual": 49367882.91,
+        "model": 53133708.48,
+        "last_year": 48297073.23,
+        "last_week": 66472518.98,
+        "model_error_pct": 7.63,
+        "last_year_error_pct": -2.17,
+        "model_wape_pct": 17.34,
+        "last_year_wape_pct": 14.43,
+        "week_type": ""
+      },
+      {
+        "Date": "2011-12-09",
+        "actual": 55521225.86,
+        "model": 52799605.58,
+        "last_year": 54237388.85,
+        "last_week": 49368034.25,
+        "model_error_pct": -4.9,
+        "last_year_error_pct": -2.31,
+        "model_wape_pct": 10.55,
+        "last_year_wape_pct": 14.51,
+        "week_type": ""
+      },
+      {
+        "Date": "2011-12-16",
+        "actual": 59994169.23,
+        "model": 57393269.74,
+        "last_year": 60967970.68,
+        "last_week": 55521363.41,
+        "model_error_pct": -4.34,
+        "last_year_error_pct": 1.62,
+        "model_wape_pct": 10.36,
+        "last_year_wape_pct": 14.32,
+        "week_type": ""
+      },
+      {
+        "Date": "2011-12-23",
+        "actual": 76905139.32,
+        "model": 66344918.01,
+        "last_year": 80451785.49,
+        "last_week": 59994674.35,
+        "model_error_pct": -13.73,
+        "last_year_error_pct": 4.61,
+        "model_wape_pct": 15.64,
+        "last_year_wape_pct": 14.13,
+        "week_type": "Pre-Christmas peak"
+      },
+      {
+        "Date": "2011-12-30",
+        "actual": 46023757.02,
+        "model": 56639587.68,
+        "last_year": 40677622.56,
+        "last_week": 76900922.17,
+        "model_error_pct": 23.07,
+        "last_year_error_pct": -11.62,
+        "model_wape_pct": 24.5,
+        "last_year_wape_pct": 18.44,
+        "week_type": "Post-Christmas (flagged)"
+      }
+    ]
+  },
+  "checks": {
+    "d2_30dec_flags": 150,
+    "d2_30dec_above_last_year": 112,
+    "d2_lag52_only_flags": 1479,
+    "d2_lag52_overlap": 874,
+    "d2_rate_eligible": 6.0,
+    "peak_share_eligible_pct": 10.0,
+    "winsor_prechristmas_pct": 47.0,
+    "silhouette_by_k": {
+      "2": 0.436,
+      "3": 0.257,
+      "4": 0.194,
+      "5": 0.232,
+      "6": 0.216,
+      "7": 0.216,
+      "8": 0.22
+    },
+    "replication_base_rate_pct": 60.0,
+    "within_week_lift_median": 1.14,
+    "within_week_above_1_2": 18,
+    "se_store_cluster": 0.257,
+    "se_week_cluster": 1.2,
+    "p_store_cluster": 0.017,
+    "ari_alt_features": 0.44,
+    "train_target_weeks": 65,
+    "md_per_m_era": {
+      "Flagship anchors": 14311.0,
+      "Holiday-dependent value stores": 22983.0,
+      "Mainstream mid-market": 18961.0,
+      "Small efficient everyday stores": 6077.0
+    },
+    "within_week_lift_pairs": {
+      "24-33": 1.34,
+      "1-18": 1.02,
+      "90-92": 1.49,
+      "34-35": 1.27,
+      "5-55": 1.1,
+      "18-27": 1.03,
+      "16-56": 1.1,
+      "18-26": 1.03,
+      "18-28": 1.04,
+      "27-29": 1.14,
+      "24-31": 1.16,
+      "18-44": 1.01
+    }
+  },
+  "meta": {
+    "project": "Integrated Retail Analytics for Store Optimization and Demand Forecasting",
+    "project_id": 97,
+    "module": "Module 8: Advanced Machine Learning",
+    "author": "Mitesh Chavan",
+    "date": "December 2026",
+    "github": "https://github.com/miteshchvm/integrated-retail-analytics",
+    "video": "link to be added",
+    "dataset_source": "Course Google Drive folder ('Retail Datsets'), accessed 2026-12-21; originally Kaggle Walmart Recruiting - Store Sales Forecasting (2014)",
+    "environment": {
+      "python": "3.13.5",
+      "pandas": "3.1.2",
+      "numpy": "2.5.5",
+      "scikit-learn": "1.10.0",
+      "statsmodels": "0.15.0"
+    },
+    "run_date": "2026-12-22"
+  },
+  "model": {
+    "path": "models/best_model.joblib",
+    "model_type": "Random Forest RF-3 (100 trees, depth 18, leaf 10, mtry 0.6)",
+    "model_class": "sklearn.ensemble.RandomForestRegressor",
+    "n_features": 24,
+    "artifact_size_mb": 35.2,
+    "target": "Weekly_Sales (USD, raw; negative returns retained)",
+    "training_rows": 185611,
+    "training_period": [
+      "2010-02-05",
+      "2012-04-27"
+    ],
+    "validation_rows": 37717,
+    "holdout_rows": 75472,
+    "holdout_period": [
+      "2012-05-04",
+      "2012-10-26"
+    ],
+    "holdout_metrics": {
+      "MAE": 1223.1,
+      "RMSE": 2558.3,
+      "WMAE": 1243.6,
+      "WAPE": 7.57,
+      "R2": 0.9866
+    },
+    "baseline_last_wmae": 1651.6,
+    "hyperparameters": {
+      "n_estimators": 100,
+      "max_depth": 18,
+      "min_samples_leaf": 10,
+      "max_features": 0.6
+    },
+    "feature_groups": {
+      "calendar_and_context": [
+        "Store",
+        "Dept",
+        "store_type_code",
+        "Size",
+        "week",
+        "month",
+        "IsHoliday",
+        "holiday_type_code",
+        "week_sin",
+        "week_cos"
+      ],
+      "autoregressive": [
+        "lag_1",
+        "lag_2",
+        "lag_3",
+        "lag_4",
+        "lag_52",
+        "lag_53",
+        "roll_mean_4",
+        "roll_mean_13",
+        "roll_std_13"
+      ],
+      "lagged_external": [
+        "Temperature_lag1",
+        "Fuel_Price_lag1",
+        "CPI_lag1",
+        "Unemployment_lag1"
+      ],
+      "lagged_markdown": [
+        "total_markdown_lag1"
+      ]
+    },
+    "usage": "model = joblib.load('models/best_model.joblib'); model.predict(df[FEATURES])  # columns in metadata['features'] order",
+    "limitations": [
+      "Holdout ends 2012-10-26 and contains no Thanksgiving or pre-Christmas weeks. In a separate Nov-Dec 2011 backtest the same configuration lost to repeating last year's sales; do not use it alone for peak planning.",
+      "Requires 52 weeks of series history; 1,431 holdout rows (1.9%) without it are excluded (use F0 or a department prior for cold start).",
+      "Origin-safe by design: uses lagged external and markdown values only; do not feed future actuals.",
+      "Point forecasts only; no prediction intervals."
+    ]
+  }
+}

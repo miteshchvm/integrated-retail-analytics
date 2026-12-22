@@ -1,0 +1,7 @@
+Detector,Group,Rows,Flags,"Rate per 1,000 rows"
+D1,Holiday weeks,29661,738,24.9
+D1,Non-holiday weeks,391909,3677,9.4
+D2,Holiday weeks,29661,240,8.1
+D2,Non-holiday weeks,391909,1324,3.4
+D3,Holiday weeks,29661,2492,84.0
+D3,Non-holiday weeks,391909,116,0.3
